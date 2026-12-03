@@ -128,6 +128,26 @@
     color: var(--text-muted);
   }
 
+  .cd-origin {
+    margin-top: 6px;
+    padding-top: 7px;
+    border-top: 1px solid var(--border);
+    font-size: 0.72rem;
+    line-height: 1.45;
+    color: var(--text-muted);
+  }
+
+  .cd-origin.gift { color: #e3a6c4; }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
   footer {
     margin-top: 56px;
     text-align: center;
@@ -159,7 +179,7 @@
 
   <header>
     <h1>Coleção de CDs</h1>
-    <p>Os CDs que já tenho na estante, em ordem alfabética de artista.</p>
+    <p>Os CDs que já tenho na estante, em ordem alfabética de artista — e, quando lembro, de onde cada um veio.</p>
   </header>
 
   <ul class="cd-grid">
@@ -221,6 +241,7 @@
           <h2 class="cd-title">Imaginations From the Other Side</h2>
           <div class="cd-artist">Blind Guardian</div>
           <div class="cd-year">1995</div>
+          <p class="cd-origin gift"><span aria-hidden="true">🎁</span> <span class="visually-hidden">Presente: </span>Presente de aniversário do Zezinho</p>
         </div>
       </li>
       <li class="cd-card">
@@ -231,6 +252,29 @@
           <h2 class="cd-title">A Rush of Blood to the Head</h2>
           <div class="cd-artist">Coldplay</div>
           <div class="cd-year">2002</div>
+          <p class="cd-origin gift"><span aria-hidden="true">🎁</span> <span class="visually-hidden">Presente: </span>Presente de aniversário da Liu</p>
+        </div>
+      </li>
+      <li class="cd-card">
+        <div class="cd-cover-wrap">
+          <img class="cd-cover" src="img/cds/the-cure-disintegration.jpg" alt="" loading="lazy">
+        </div>
+        <div class="cd-info">
+          <h2 class="cd-title">Disintegration</h2>
+          <div class="cd-artist">The Cure</div>
+          <div class="cd-year">1989</div>
+          <p class="cd-origin bought"><span aria-hidden="true">🛍️</span> <span class="visually-hidden">Comprado em: </span>La Feltrinelli da estação de Nápoles, no fim do bate-e-volta Nápoles–Roma. Foi um achado!</p>
+        </div>
+      </li>
+      <li class="cd-card">
+        <div class="cd-cover-wrap">
+          <img class="cd-cover" src="img/cds/deftones-around-the-fur.jpg" alt="" loading="lazy">
+        </div>
+        <div class="cd-info">
+          <h2 class="cd-title">Around the Fur</h2>
+          <div class="cd-artist">Deftones</div>
+          <div class="cd-year">1997</div>
+          <p class="cd-origin bought"><span aria-hidden="true">🛍️</span> <span class="visually-hidden">Comprado em: </span>Fnac Glòries (no Westfield Glòries?), Barcelona</p>
         </div>
       </li>
       <li class="cd-card">
@@ -285,6 +329,28 @@
       </li>
       <li class="cd-card">
         <div class="cd-cover-wrap">
+          <img class="cd-cover" src="img/cds/fishmans-long-season.jpg" alt="" loading="lazy">
+        </div>
+        <div class="cd-info">
+          <h2 class="cd-title">Long Season</h2>
+          <div class="cd-artist">Fishmans</div>
+          <div class="cd-year">1996</div>
+          <p class="cd-origin gift"><span aria-hidden="true">🎁</span> <span class="visually-hidden">Presente: </span>Presente de Cord e Koba, que compraram pra mim no Japão</p>
+        </div>
+      </li>
+      <li class="cd-card">
+        <div class="cd-cover-wrap">
+          <img class="cd-cover" src="img/cds/fishmans-uchu-nippon-setagaya.jpg" alt="" loading="lazy">
+        </div>
+        <div class="cd-info">
+          <h2 class="cd-title">宇宙 日本 世田谷 [Uchu Nippon Setagaya]</h2>
+          <div class="cd-artist">Fishmans</div>
+          <div class="cd-year">1997</div>
+          <p class="cd-origin gift"><span aria-hidden="true">🎁</span> <span class="visually-hidden">Presente: </span>Presente de Cord e Koba, que compraram pra mim no Japão</p>
+        </div>
+      </li>
+      <li class="cd-card">
+        <div class="cd-cover-wrap">
           <img class="cd-cover" src="img/cds/masaharu-iwata-and-hitoshi-sakimoto-final-fantasy-tactics.jpg" alt="" loading="lazy">
         </div>
         <div class="cd-info">
@@ -301,6 +367,7 @@
           <h2 class="cd-title">In the Court of the Crimson King</h2>
           <div class="cd-artist">King Crimson</div>
           <div class="cd-year">1969</div>
+          <p class="cd-origin bought"><span aria-hidden="true">🛍️</span> <span class="visually-hidden">Comprado em: </span>Galeria do Rock, no dia do show do Opeth (loja a confirmar)</p>
         </div>
       </li>
       <li class="cd-card">
@@ -351,6 +418,7 @@
           <h2 class="cd-title">The Last Will and Testament</h2>
           <div class="cd-artist">Opeth</div>
           <div class="cd-year">2024</div>
+          <p class="cd-origin bought"><span aria-hidden="true">🛍️</span> <span class="visually-hidden">Comprado em: </span>Galeria do Rock, no dia do show do Opeth (loja a confirmar)</p>
         </div>
       </li>
       <li class="cd-card">
@@ -375,6 +443,17 @@
       </li>
       <li class="cd-card">
         <div class="cd-cover-wrap">
+          <img class="cd-cover" src="img/cds/radiohead-the-bends.jpg" alt="" loading="lazy">
+        </div>
+        <div class="cd-info">
+          <h2 class="cd-title">The Bends</h2>
+          <div class="cd-artist">Radiohead</div>
+          <div class="cd-year">1995</div>
+          <p class="cd-origin bought"><span aria-hidden="true">🛍️</span> <span class="visually-hidden">Comprado em: </span>Fnac Rambles, Barcelona, num dia em que eu estava passando muito mal — nem deu pra esperar o tax free</p>
+        </div>
+      </li>
+      <li class="cd-card">
+        <div class="cd-cover-wrap">
           <img class="cd-cover" src="img/cds/radiohead-in-rainbows.jpg" alt="" loading="lazy">
         </div>
         <div class="cd-info">
@@ -393,10 +472,21 @@
           <div class="cd-year">1997</div>
         </div>
       </li>
+      <li class="cd-card">
+        <div class="cd-cover-wrap">
+          <img class="cd-cover" src="img/cds/slipknot-slipknot.jpg" alt="" loading="lazy">
+        </div>
+        <div class="cd-info">
+          <h2 class="cd-title">Slipknot</h2>
+          <div class="cd-artist">Slipknot</div>
+          <div class="cd-year">1999</div>
+          <p class="cd-origin bought"><span aria-hidden="true">🛍️</span> <span class="visually-hidden">Comprado em: </span>Fnac Glòries (no Westfield Glòries?), Barcelona</p>
+        </div>
+      </li>
   </ul>
 
   <footer>
-    <p>Coleção de CDs · Atualizado em 16 de novembro de 2026</p>
+    <p>Coleção de CDs · Atualizado em 3 de dezembro de 2026</p>
     <p><a href="index.html">← Voltar para o início</a></p>
   </footer>
 
